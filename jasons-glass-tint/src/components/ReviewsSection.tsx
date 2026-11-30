@@ -137,7 +137,7 @@ export default function ReviewsSection() {
                 <button
                   key={i}
                   onClick={() => setIdx(i)}
-                  className="group h-6 px-1 flex items-center cursor-pointer"
+                  className="group h-6 min-w-6 flex items-center justify-center cursor-pointer"
                   aria-label={`Go to review ${i + 1}`}
                 >
                   <span className={`block transition-all duration-300 ${i === idx ? 'w-6 h-1.5 bg-jgt-gold' : 'w-1.5 h-1.5 bg-jgt-border group-hover:bg-jgt-muted'}`} />

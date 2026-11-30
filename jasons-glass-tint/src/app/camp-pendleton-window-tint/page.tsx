@@ -34,7 +34,7 @@ export default function Page() {
         },
         {
           heading: "Residential and Base-Area Housing",
-          body: "Military families living in base-area neighborhoods around Camp Pendleton — in Oceanside, San Clemente, San Juan Capistrano, and surrounding communities — deal with the same intense Southern California sun as everyone else in the region. Residential solar control film reduces interior heat gain significantly, lowering cooling costs and making living spaces more comfortable during California's long warm season. UV protection preserves furniture, flooring, and interior finishes — important for families who want their home to stay in good condition throughout their time at Pendleton. Jason serves base-area residential clients directly and can typically coordinate a visit around your schedule.",
+          body: "Military families living in base-area neighborhoods around Camp Pendleton — in Oceanside, San Clemente, and surrounding communities — deal with the same intense Southern California sun as everyone else in the region. Residential solar control film reduces interior heat gain significantly, lowering cooling costs and making living spaces more comfortable during California's long warm season. UV protection preserves furniture, flooring, and interior finishes — important for families who want their home to stay in good condition throughout their time at Pendleton. Jason serves base-area residential clients directly and can typically coordinate a visit around your schedule.",
         },
         {
           heading: "Glare Reduction and Privacy",
@@ -58,7 +58,7 @@ export default function Page() {
       faqs={[
         {
           q: 'Does Jason serve the Camp Pendleton area directly?',
-          a: "Yes. Jason serves clients in and around Camp Pendleton — including base-adjacent communities in Oceanside, San Clemente, and San Juan Capistrano. Text him at (949) 496-8468 to discuss your project and arrange a time.",
+          a: "Yes. Jason serves clients in and around Camp Pendleton — including base-adjacent communities in Oceanside and San Clemente. Text him at (949) 496-8468 to discuss your project and arrange a time.",
         },
         {
           q: 'What is the best window film for a vehicle parked on base?',

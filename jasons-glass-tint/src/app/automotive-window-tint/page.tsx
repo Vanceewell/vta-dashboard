@@ -51,7 +51,7 @@ export default function Page() {
         },
         {
           q: 'What kind of film does Jason use?',
-          a: 'Jason installs premium American-made window film on every vehicle. The film provides high heat rejection, maximum UV protection (up to 99.9%), and no interference with GPS, cell phones, or EV charging systems. It is color-stable and built to last — it will not purple, fade, or peel over time.',
+          a: 'Jason installs premium American-made window film from Madico on every vehicle. The film provides high heat rejection, maximum UV protection (up to 99.9%), and no interference with GPS, cell phones, or EV charging systems. It is color-stable and built to last — it will not purple, fade, or peel over time.',
         },
         {
           q: 'How long should I wait to roll down my windows?',

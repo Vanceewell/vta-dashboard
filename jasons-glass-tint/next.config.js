@@ -16,6 +16,23 @@ const nextConfig = {
           { key: 'Link', value: '</llms.txt>; rel="alternate"; type="text/markdown"' },
         ],
       },
+      // Photos keep their file names, so let browsers reuse them for a week
+      // instead of re-checking every photo on every visit.
+      {
+        source: '/images/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=86400' },
+        ],
+      },
+      // Basic safety headers for every page.
+      {
+        source: '/:path*',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+        ],
+      },
     ];
   },
   // Old WordPress / pre-2017 URLs that Google still knows. The May 2026

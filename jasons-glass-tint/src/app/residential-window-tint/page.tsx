@@ -30,7 +30,7 @@ export default function Page() {
       sections={[
         {
           heading: "Residential Window Film for San Clemente Homes",
-          body: "Jason has been installing residential window film throughout Orange County and San Clemente since 1989. He understands the specific challenges of coastal California homes — intense UV exposure year-round, glare off the Pacific on western exposures, and the need to preserve views while controlling heat. Whether you live in a Talega hillside home, a downtown San Clemente bungalow, or a Dana Point cliff-side property, the right window film can transform your indoor environment without even noticing the film is there.",
+          body: "Jason has been installing residential window film throughout Orange County and San Clemente since 1989. He understands the specific challenges of coastal California homes — intense UV exposure year-round, glare off the Pacific on western exposures, and the need to preserve views while controlling heat. Whether you live in a Talega hillside home, a downtown San Clemente bungalow, or a Dana Point cliff-side property, the right window film can transform your indoor environment, and you won't even notice the film is there.",
         },
         {
           heading: "Solar Control Film: Comfort and Energy Savings",
@@ -53,7 +53,7 @@ export default function Page() {
       faqs={[
         {
           q: 'Will residential window tinting affect my view?',
-          a: "Often times the view is enhanced. Quality solar control film is engineered to maintain high visible light transmission while blocking heat and UV. From the inside, the view is virtually unchanged. From the outside, the film gives a subtle, uniform appearance that many homeowners prefer to untreated glass.",
+          a: "Often the view is enhanced. Quality solar control film is engineered to maintain high visible light transmission while blocking heat and UV. From the inside, the view is virtually unchanged. From the outside, the film gives a subtle, uniform appearance that many homeowners prefer to untreated glass.",
         },
         {
           q: 'Can I tint just a few windows instead of the whole house?',

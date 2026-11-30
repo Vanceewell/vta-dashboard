@@ -28,6 +28,27 @@ export interface LPProps {
   relatedLinks: { label: string; href: string }[];
 }
 
+// The price question, worded for the page it sits on. Same honest answer
+// everywhere: no dollar figures, Jason quotes each job himself.
+const QUOTE_TAIL = "The price he quotes is the price you pay, with no upsells or hidden fees. Text him a photo at (949) 496-8468 and he'll reply personally with a recommendation and a price.";
+const COST_FAQS: Record<string, { q: string; a: string }> = {
+  '/automotive-window-tint':  { q: 'How much does car window tinting cost?',          a: `It depends on the vehicle, how many windows you want done and the film you choose, so Jason quotes every car individually. ${QUOTE_TAIL}` },
+  '/residential-window-tint': { q: 'How much does home window tinting cost?',         a: `It depends on how many windows you have, their size and the film you choose, so Jason quotes every home individually. ${QUOTE_TAIL}` },
+  '/commercial-window-tint':  { q: 'How much does commercial window tinting cost?',   a: `It depends on how much glass the building has and the film you choose, so Jason quotes every commercial job individually. ${QUOTE_TAIL}` },
+  '/marine-window-tint':      { q: 'How much does boat window tinting cost?',         a: `It depends on the boat, the number and shape of its windows and the film you choose, so Jason quotes every boat individually. ${QUOTE_TAIL}` },
+  '/frost-film':              { q: 'How much does frosted privacy film cost?',        a: `It depends on how much glass you want covered and the film or pattern you choose, so Jason quotes every job individually. ${QUOTE_TAIL}` },
+  '/safety-film':             { q: 'How much does safety and security film cost?',    a: `It depends on how much glass you want protected and the film you choose, so Jason quotes every job individually. ${QUOTE_TAIL}` },
+};
+function costFaqFor(pathname: string): FAQ {
+  const specific = COST_FAQS[pathname];
+  if (specific) return { ...specific, cta: true };
+  return {
+    q: 'How much does window tint cost?',
+    a: `It depends on what you're tinting (the vehicle, or the number and size of windows) and the film you choose, so Jason quotes every job individually. ${QUOTE_TAIL}`,
+    cta: true,
+  };
+}
+
 export default function LandingPageTemplate({ hero, intro, sections, benefits, benefitsHeading, faqs, relatedLinks }: LPProps) {
   const [heroImgUrl, setHeroImgUrl] = useState((hero.slot && SITE_IMAGE_URLS[hero.slot]) || hero.img);
 
@@ -37,6 +58,11 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
       if (urls[hero.slot!]) setHeroImgUrl(urls[hero.slot!]!);
     }).catch(() => {});
   }, [hero.slot]);
+
+  // Two real customer reviews per page; the pair varies by page so the pages
+  // don't all repeat the same two.
+  const start = hero.headline.length % REVIEWS.length;
+  const pageReviews = [REVIEWS[start], REVIEWS[(start + 3) % REVIEWS.length]];
 
   // Breadcrumb data (Home > this page) for search engines.
   const pathname = usePathname();
@@ -49,22 +75,11 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
     ],
   };
 
-  // Two real customer reviews per page; the pair varies by page so the pages
-  // don't all repeat the same two.
-  const start = hero.headline.length % REVIEWS.length;
-  const pageReviews = [REVIEWS[start], REVIEWS[(start + 3) % REVIEWS.length]];
-
-  // Every page leads with the price question (the most-searched one). No dollar
+  // Every page leads with the price question (the most-searched one), worded
+  // for that page so 13 pages don't repeat one identical question. No dollar
   // figures: Jason quotes each job, so the answer sends people to a quote.
   const hasCostFaq = faqs.some(f => /cost|how much|price/i.test(f.q));
-  const allFaqs: FAQ[] = hasCostFaq ? faqs : [
-    {
-      q: 'How much does window tint cost?',
-      a: "It depends on what you're tinting (the vehicle, or the number and size of windows) and the film you choose, so Jason quotes every job individually. The price he quotes is the price you pay, with no upsells or hidden fees. Text him a photo of your car or windows at (949) 496-8468 and he'll reply personally with a recommendation and a price.",
-      cta: true,
-    },
-    ...faqs,
-  ];
+  const allFaqs: FAQ[] = hasCostFaq ? faqs : [costFaqFor(pathname), ...faqs];
 
   // FAQ structured data built from the same list shown on the page, so the
   // markup always matches the visible questions (Google requires that).

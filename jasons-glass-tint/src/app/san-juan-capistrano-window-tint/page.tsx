@@ -26,7 +26,7 @@ export default function Page() {
         img:      "/images/site/residentialPageHero.jpg",
         slot:     'sanJuanPageHero',
       }}
-      intro="San Juan Capistrano is a community with deep roots and a growing modern character. Whether you're in a historic Capistrano Beach home, a newer Vermejo or Pacifica neighborhood, or running a business on Ortega Highway, Jason's Glass Tint brings the same premium service to SJC that it has for San Clemente since 1989."
+      intro="San Juan Capistrano is a community with deep roots and a growing modern character. Whether you're in a historic home near the Mission, a newer neighborhood, or running a business on Ortega Highway, Jason's Glass Tint brings the same premium service to SJC that it has for San Clemente since 1989."
       sections={[
         {
           heading: "Residential Window Tinting in San Juan Capistrano",
