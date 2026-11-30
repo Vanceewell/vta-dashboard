@@ -7,6 +7,17 @@ const nextConfig = {
       { protocol: 'https', hostname: '*.supabase.co' },
     ],
   },
+  // Point AI agents at the plain-text summary of the business (llms.txt).
+  async headers() {
+    return [
+      {
+        source: '/',
+        headers: [
+          { key: 'Link', value: '</llms.txt>; rel="alternate"; type="text/markdown"' },
+        ],
+      },
+    ];
+  },
   // Old WordPress / pre-2017 URLs that Google still knows. The May 2026
   // rebuild dropped them (they 404'd); permanent redirects pass their
   // ranking to the matching new page.

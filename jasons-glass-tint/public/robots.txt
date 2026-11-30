@@ -1,4 +1,7 @@
 User-agent: *
+# Content Signals: search engines and AI assistants may use this site
+# to find, cite and learn about Jason's Glass Tint.
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # Exclude admin
