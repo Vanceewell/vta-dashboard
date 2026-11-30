@@ -19,7 +19,7 @@ export default function Page() {
         label:    "Ladera Ranch, California",
         headline: "Window Tinting in Ladera Ranch",
         sub:      "Ladera Ranch's well-kept communities and newer-construction homes are a natural fit for premium window film. Jason serves Ladera Ranch clients directly -- personally installing every residential, automotive, and commercial project.",
-        img:      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1400&q=80",
+        img:      "/images/site/residentialPageHero.jpg",
         slot:     'laderaRanchPageHero',
       }}
       intro="Ladera Ranch is a planned community built for the California lifestyle -- and Southern California's sun doesn't spare it. Premium window film is one of the most practical upgrades a Ladera Ranch homeowner can make, reducing heat, protecting interiors, and cutting energy costs year-round."

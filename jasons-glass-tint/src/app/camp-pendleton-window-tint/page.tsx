@@ -19,7 +19,7 @@ export default function Page() {
         label:    "Camp Pendleton",
         headline: "Window Tinting for Marines & Military Families",
         sub:      "Jason's Glass Tint proudly serves the Marines and military families at and near Camp Pendleton. Straightforward pricing, quality film, and work done right -- installed personally by Jason every time.",
-        img:      "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=1400&q=80",
+        img:      "/images/site/automotivePageHero.jpg",
         slot:     'campPendletonPageHero',
       }}
       intro="Camp Pendleton's Southern California location means intense sun, significant UV exposure, and heat that accumulates quickly in vehicles and base-area housing. Premium window film is one of the most practical and durable upgrades for military personnel and their families -- and Jason has been serving this community with respect and quality for decades."

@@ -18,6 +18,9 @@ const AREA_LINKS = [
   { label: 'Talega',               href: '/talega-window-tint'               },
   { label: 'Dana Point',           href: '/dana-point-window-tint'           },
   { label: 'San Juan Capistrano',  href: '/san-juan-capistrano-window-tint'  },
+  { label: 'Ladera Ranch',         href: '/ladera-ranch-window-tint'         },
+  { label: 'Rancho Mission Viejo', href: '/rancho-mission-viejo-window-tint' },
+  { label: 'Camp Pendleton',       href: '/camp-pendleton-window-tint'       },
   { label: 'South Orange County',  href: '/#service-areas'                    },
 ];
 

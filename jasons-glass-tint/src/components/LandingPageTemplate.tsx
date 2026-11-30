@@ -8,6 +8,7 @@ import FloatingCTA from './FloatingCTA';
 import { fetchSiteImages, type SiteImageSlot } from '@/lib/siteImages';
 import { SITE_IMAGE_URLS } from '@/lib/siteImageSnapshot';
 import { trackTextJasonClick, trackPhoneCallClick } from '@/lib/gtag';
+import { REVIEWS } from './ReviewsSection';
 
 export interface FAQ     { q: string; a: string; }
 export interface LPProps {
@@ -36,6 +37,11 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
     }).catch(() => {});
   }, [hero.slot]);
 
+  // Two real customer reviews per page; the pair varies by page so the pages
+  // don't all repeat the same two.
+  const start = hero.headline.length % REVIEWS.length;
+  const pageReviews = [REVIEWS[start], REVIEWS[(start + 3) % REVIEWS.length]];
+
   // FAQ structured data built from the same list shown on the page, so the
   // markup always matches the visible questions (Google requires that).
   const faqSchema = faqs.length ? {
@@ -51,7 +57,9 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
 
       {/* ── HERO ──── */}
       <section className="relative min-h-[70vh] flex items-end pb-20 lg:pb-28 overflow-hidden bg-jgt-black">
-        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url('${heroImgUrl}')` }} />
+        {/* Real <img> (not a CSS background) so Google Images can index the photo. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={heroImgUrl} alt={`${hero.headline}, Jason's Glass Tint`} fetchPriority="high" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black/40" />
         <div className="relative max-w-5xl mx-auto px-6 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
@@ -136,6 +144,21 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
                 <div className="mt-4 pt-4 border-t border-jgt-border/30">
                   <p className="font-sans text-jgt-muted text-xs text-center">San Clemente, California</p>
                 </div>
+              </div>
+
+              {/* Customer reviews */}
+              <div className="glass-light p-6">
+                <h4 className="font-sans text-xs tracking-[0.16em] uppercase text-jgt-gold mb-4">What Customers Say</h4>
+                <div className="space-y-5">
+                  {pageReviews.map((r) => (
+                    <figure key={r.name}>
+                      <div className="text-jgt-gold text-xs tracking-widest mb-2" aria-label="5 out of 5 stars">★★★★★</div>
+                      <blockquote className="font-sans font-light text-jgt-muted text-xs leading-relaxed">“{r.text.length > 240 ? r.text.slice(0, r.text.lastIndexOf(' ', 240)) + '…' : r.text}”</blockquote>
+                      <figcaption className="font-sans text-jgt-text text-xs mt-2">{r.name}, {r.location}</figcaption>
+                    </figure>
+                  ))}
+                </div>
+                <a href="https://www.google.com/maps?cid=10756109855489898423" target="_blank" rel="noopener noreferrer" className="block font-sans text-xs text-jgt-gold hover:underline mt-5">Read more reviews on Google</a>
               </div>
 
               {/* Related pages */}

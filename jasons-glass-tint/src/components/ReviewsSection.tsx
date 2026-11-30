@@ -3,7 +3,7 @@ import { useState, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 // AI-EDITABLE: reviews
-const REVIEWS = [
+export const REVIEWS = [
   {
     name:     'Brandon C.',
     location: 'San Clemente, CA',

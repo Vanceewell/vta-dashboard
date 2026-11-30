@@ -19,7 +19,7 @@ export default function Page() {
         label:    "Rancho Mission Viejo, California",
         headline: "Window Tinting in Rancho Mission Viejo",
         sub:      "Rancho Mission Viejo's newer homes and family-focused communities are a natural fit for premium residential and automotive window tinting. Jason serves Rancho Mission Viejo directly — personally installing every project.",
-        img:      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1400&q=80",
+        img:      "/images/site/talegaPageHero.jpg",
         slot:     'ranchMissionViejoPageHero',
       }}
       intro="Rancho Mission Viejo is one of South Orange County's newest and most thoughtfully designed communities — built for families, designed for California living, and exposed to the same relentless Southern California sun that makes quality window film a practical necessity rather than a luxury."
