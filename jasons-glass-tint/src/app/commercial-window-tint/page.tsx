@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Commercial Window Tinting Orange County | Jason's Glass Tint",
     description: "Professional commercial tinting for San Clemente and South OC businesses. Solar control, privacy film, storefront tinting by Jason himself.",
     url: 'https://www.jasonsglasstint.com/commercial-window-tint',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/images/site/commercialPageHero.jpg', width: 1920, height: 1191, alt: "Window tint by Jason's Glass Tint" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/commercial-window-tint' },
 };

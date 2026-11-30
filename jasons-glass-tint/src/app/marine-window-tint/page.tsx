@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Marine Window Tinting San Clemente | Jason's Glass Tint",
     description: "Marine-grade window film for boats and yachts at Dana Point Harbor and San Clemente. Jason personally installs every marine project.",
     url: 'https://www.jasonsglasstint.com/marine-window-tint',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: "Jason's Glass Tint — San Clemente" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/marine-window-tint' },
 };
@@ -22,7 +26,7 @@ export default function Page() {
         img:      "https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?w=1400&q=80",
         slot:     'marinePageHero',
       }}
-      intro="Water reflects and amplifies UV radiation — meaning UV exposure on the water can be 50% higher than on land. Marine window film isn't just a comfort upgrade; it's a meaningful protection investment for passengers, interior materials, and the vessel itself."
+      intro="Water and sea foam reflect UV radiation back up at you — meaning UV exposure on the water is higher than on land. Marine window film isn't just a comfort upgrade; it's a meaningful protection investment for passengers, interior materials, and the vessel itself."
       sections={[
         {
           heading: "Why Marine Window Film Is Different",

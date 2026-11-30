@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Window Tinting Ladera Ranch | Jason's Glass Tint",
     description: "Serving Ladera Ranch with premium window film installation. Residential, automotive, and commercial tinting by Jason himself. No subcontractors.",
     url: 'https://www.jasonsglasstint.com/ladera-ranch-window-tint',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/images/site/residentialPageHero.jpg', width: 1920, height: 1113, alt: "Window tint by Jason's Glass Tint" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/ladera-ranch-window-tint' },
 };

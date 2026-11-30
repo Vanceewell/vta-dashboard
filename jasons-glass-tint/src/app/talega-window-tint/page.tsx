@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Window Tinting Talega, CA | Jason's Glass Tint",
     description: "Serving Talega since 1989. Premium home and automotive tinting by Jason himself. No subcontractors, honest pricing.",
     url: 'https://www.jasonsglasstint.com/talega-window-tint',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: "Jason's Glass Tint — San Clemente" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/talega-window-tint' },
 };

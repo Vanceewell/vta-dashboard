@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Window Tinting Rancho Mission Viejo | Jason's Glass Tint",
     description: "Serving Rancho Mission Viejo with premium window film. Residential and automotive tinting by Jason himself — no subcontractors, honest pricing.",
     url: 'https://www.jasonsglasstint.com/rancho-mission-viejo-window-tint',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: "Jason's Glass Tint — San Clemente" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/rancho-mission-viejo-window-tint' },
 };

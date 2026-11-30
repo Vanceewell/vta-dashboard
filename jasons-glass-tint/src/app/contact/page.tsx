@@ -8,6 +8,15 @@ export const metadata: Metadata = {
   title:       'Contact Jason for a Window Tint Quote',
   description: "Text or call Jason at (949) 496-8468 for a window tint quote. Jason's Glass Tint, 23 Via Conocido, San Clemente, CA 92673. Serving South Orange County.",
   alternates:  { canonical: URL },
+  openGraph: {
+    title: "Contact Jason | Jason's Glass Tint",
+    description: "Text or call Jason at (949) 496-8468 for a window tint quote in San Clemente and South Orange County.",
+    url: URL,
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: "Jason's Glass Tint — San Clemente" }],
+  },
 };
 
 const schema = {

@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Residential Window Tinting San Clemente | Jason's Glass Tint",
     description: "Premium home window tinting by Jason himself. Solar control, privacy film, and safety film for San Clemente homes and South Orange County.",
     url: 'https://www.jasonsglasstint.com/residential-window-tint',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/images/site/residentialPageHero.jpg', width: 1920, height: 1113, alt: "Window tint by Jason's Glass Tint" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/residential-window-tint' },
 };

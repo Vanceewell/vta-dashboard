@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Safety & Security Window Film | Jason's Glass Tint",
     description: "Safety film holds broken glass in place — added protection for homes, businesses, and vehicles. Installed personally by Jason in San Clemente and South Orange County.",
     url: 'https://www.jasonsglasstint.com/safety-film',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/images/site/safetyPageHero.jpg', width: 1920, height: 883, alt: "Window tint by Jason's Glass Tint" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/safety-film' },
 };

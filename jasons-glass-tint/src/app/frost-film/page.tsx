@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Frost Film & Privacy Window Film | Jason's Glass Tint",
     description: "Frosted privacy film for bathrooms, office glass, and residential windows. Natural light in, unwanted sightlines out. 40+ years of professional installation.",
     url: 'https://www.jasonsglasstint.com/frost-film',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: "Jason's Glass Tint — San Clemente" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/frost-film' },
 };

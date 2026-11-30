@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Automotive Window Tinting San Clemente | Jason's Glass Tint",
     description: "40+ years tinting cars, trucks, and SUVs in San Clemente. Premium American-made film, factory-precise installation by Jason himself.",
     url: 'https://www.jasonsglasstint.com/automotive-window-tint',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/images/site/automotivePageHero.jpg', width: 1920, height: 1080, alt: "Window tint by Jason's Glass Tint" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/automotive-window-tint' },
 };

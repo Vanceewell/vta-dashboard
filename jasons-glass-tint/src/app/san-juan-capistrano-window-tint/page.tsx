@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Window Tinting San Juan Capistrano | Jason's Glass Tint",
     description: "Premium residential and commercial window tinting in San Juan Capistrano by Jason himself. 40+ years experience.",
     url: 'https://www.jasonsglasstint.com/san-juan-capistrano-window-tint',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/images/site/residentialPageHero.jpg', width: 1920, height: 1113, alt: "Window tint by Jason's Glass Tint" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/san-juan-capistrano-window-tint' },
 };

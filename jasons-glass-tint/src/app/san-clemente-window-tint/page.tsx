@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Window Tinting San Clemente | Jason's Glass Tint",
     description: "40+ years of window film installation in San Clemente. Jason personally installs every project. No subcontractors. Premium film. Honest pricing.",
     url: 'https://www.jasonsglasstint.com/san-clemente-window-tint',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/images/site/sanClementePageHero.jpg', width: 1920, height: 1449, alt: "Window tint by Jason's Glass Tint" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/san-clemente-window-tint' },
 };
@@ -39,7 +43,7 @@ export default function Page() {
           },
         ]}
         benefits={[
-          '40+ years serving San Clemente exclusively',
+          'Serving San Clemente since 1989',
           'Jason personally installs every project',
           'No subcontractors, no crew turnover',
           'Premium film brand — Madico Window Film',

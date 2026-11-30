@@ -5,11 +5,11 @@ import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const navLinks = [
-  { label: 'Services',   href: '#services'   },
-  { label: 'About',      href: '#about'       },
-  { label: 'Gallery',    href: '#gallery'     },
-  { label: 'Reviews',    href: '#reviews'     },
-  { label: 'Service Areas', href: '#service-areas' },
+  { label: 'Services',   href: '/#services'   },
+  { label: 'About',      href: '/#about'       },
+  { label: 'Gallery',    href: '/#gallery'     },
+  { label: 'Reviews',    href: '/#reviews'     },
+  { label: 'Service Areas', href: '/#service-areas' },
 ];
 
 export default function Navigation() {

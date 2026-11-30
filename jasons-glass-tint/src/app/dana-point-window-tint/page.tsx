@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Window Tinting Dana Point | Jason's Glass Tint",
     description: "Car, home, and boat tinting in Dana Point by Jason himself. 40+ years experience, no subcontractors, premium film.",
     url: 'https://www.jasonsglasstint.com/dana-point-window-tint',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/images/site/danaPointPageHero.jpg', width: 1920, height: 1440, alt: "Window tint by Jason's Glass Tint" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/dana-point-window-tint' },
 };
@@ -53,7 +57,7 @@ export default function Page() {
         },
         {
           q: 'How does coastal UV affect window film differently?',
-          a: "UV reflected off ocean water is significantly more intense than on land — up to 50% higher in some conditions. This means coastal windows on vehicles, boats, and homes experience more UV stress. Premium film with certified UV rejection rates holds up better in coastal conditions than budget-tier alternatives.",
+          a: "Water and sea foam reflect UV back up, so exposure on and near the ocean is higher than inland. This means coastal windows on vehicles, boats, and homes experience more UV stress. Premium film with certified UV rejection rates holds up better in coastal conditions than budget-tier alternatives.",
         },
         {
           q: 'What residential film is best for Dana Point ocean views?',

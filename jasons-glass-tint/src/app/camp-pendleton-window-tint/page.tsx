@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     title: "Window Tinting Camp Pendleton | Jason's Glass Tint",
     description: "Serving Marines and military families near Camp Pendleton with premium window film. Automotive and residential tinting by Jason himself — straight talk, quality work.",
     url: 'https://www.jasonsglasstint.com/camp-pendleton-window-tint',
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/images/site/automotivePageHero.jpg', width: 1920, height: 1080, alt: "Window tint by Jason's Glass Tint" }],
   },
   alternates: { canonical: 'https://www.jasonsglasstint.com/camp-pendleton-window-tint' },
 };

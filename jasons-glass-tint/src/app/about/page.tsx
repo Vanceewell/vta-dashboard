@@ -8,6 +8,15 @@ export const metadata: Metadata = {
   title:       'About Jason, Owner and Installer',
   description: "Jason started tinting in 1985 at 15 and opened Jason's Glass Tint in San Clemente in 1989. He still installs every job himself. No crews, no subcontractors.",
   alternates:  { canonical: URL },
+  openGraph: {
+    title: "About Jason | Jason's Glass Tint",
+    description: "Jason started tinting in 1985 at 15, opened the shop in San Clemente in 1989, and still installs every job himself.",
+    url: URL,
+    siteName: "Jason's Glass Tint",
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: "Jason's Glass Tint — San Clemente" }],
+  },
 };
 
 const schema = {
