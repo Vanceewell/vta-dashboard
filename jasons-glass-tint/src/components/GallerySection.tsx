@@ -206,7 +206,7 @@ export default function GallerySection({ initialItems = [] }: { initialItems?: G
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={img.objectUrl}
-                      alt={img.title}
+                      alt={`${img.title}: window tint by Jason's Glass Tint, San Clemente`}
                       className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                       loading="lazy"
                       onError={(e) => { (e.target as HTMLImageElement).style.opacity = '0.1'; }}

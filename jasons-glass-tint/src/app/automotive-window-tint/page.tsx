@@ -46,16 +46,12 @@ export default function Page() {
           a: 'Most standard installs take 2–4 hours. Vehicles with complex rear windows, multiple curves, or extra panels may take longer. Jason does not rush the process.',
         },
         {
-          q: 'Can I wash my car right after tinting?',
-          a: 'You should wait a couple days before rolling the windows down so the film has time to fully cure.',
-        },
-        {
           q: 'What kind of film does Jason use?',
           a: 'Jason installs premium American-made window film on every vehicle. The film provides high heat rejection, maximum UV protection (up to 99.9%), and no interference with GPS, cell phones, or EV charging systems. It is color-stable and built to last — it will not purple, fade, or peel over time.',
         },
         {
           q: 'How long should I wait to roll down my windows?',
-          a: 'Typically a couple days.',
+          a: 'Typically a couple of days, so the film has time to fully cure.',
         },
       ]}
       relatedLinks={[

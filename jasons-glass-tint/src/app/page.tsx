@@ -12,6 +12,7 @@ import ReviewsSection    from '@/components/ReviewsSection';
 import ProcessSection    from '@/components/ProcessSection';
 import ServiceAreaSection from '@/components/ServiceAreaSection';
 import CTASection        from '@/components/CTASection';
+import HomeFaqSection    from '@/components/HomeFaqSection';
 import Footer            from '@/components/Footer';
 import FloatingCTA       from '@/components/FloatingCTA';
 import { loadGallery }   from '@/lib/galleryStorage';
@@ -35,6 +36,7 @@ export default async function HomePage() {
         <ReviewsSection />
         <ProcessSection />
         <ServiceAreaSection />
+        <HomeFaqSection />
         <CTASection />
       </main>
       <Footer />
