@@ -8,9 +8,9 @@ const SERVICE_LINKS = [
   { label: 'Residential Tint',   href: '/residential-window-tint'          },
   { label: 'Commercial Tint',    href: '/commercial-window-tint'           },
   { label: 'Marine Tint',        href: '/marine-window-tint'               },
-  { label: 'RV Tint',            href: '#contact'                          },
-  { label: 'Frost Film',         href: '#contact'                          },
-  { label: 'Safety Film',        href: '#contact'                          },
+  { label: 'RV Tint',            href: '/#contact'                          },
+  { label: 'Frost Film',         href: '/#contact'                          },
+  { label: 'Safety Film',        href: '/#contact'                          },
 ];
 
 const AREA_LINKS = [
@@ -18,15 +18,15 @@ const AREA_LINKS = [
   { label: 'Talega',               href: '/talega-window-tint'               },
   { label: 'Dana Point',           href: '/dana-point-window-tint'           },
   { label: 'San Juan Capistrano',  href: '/san-juan-capistrano-window-tint'  },
-  { label: 'South Orange County',  href: '#service-areas'                    },
+  { label: 'South Orange County',  href: '/#service-areas'                    },
 ];
 
 const QUICK_LINKS = [
   { label: 'Home',          href: '/'                 },
-  { label: 'About Jason',   href: '#about'            },
-  { label: 'Gallery',       href: '#gallery'          },
-  { label: 'Reviews',       href: '#reviews'          },
-  { label: 'Process',       href: '#process'          },
+  { label: 'About Jason',   href: '/#about'            },
+  { label: 'Gallery',       href: '/#gallery'          },
+  { label: 'Reviews',       href: '/#reviews'          },
+  { label: 'Process',       href: '/#process'          },
   { label: 'Contact',       href: '/#contact'         },
 ];
 
