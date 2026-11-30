@@ -104,7 +104,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
         />
-        {/* Google Analytics */}
+        {/* Google Analytics: G-NCJLPY9NFT = original May 2026 property (owner account unknown);
+            G-CRHJR2ZTST = Vance's own GA account, property "Jason's Glass Tint" (added 2026-11-30) */}
         <script
           async
           src="https://www.googletagmanager.com/gtag/js?id=G-NCJLPY9NFT"
@@ -116,6 +117,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
               gtag('config', 'G-NCJLPY9NFT');
+              gtag('config', 'G-CRHJR2ZTST');
             `,
           }}
         />
