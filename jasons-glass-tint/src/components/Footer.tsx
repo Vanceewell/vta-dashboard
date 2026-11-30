@@ -23,11 +23,11 @@ const AREA_LINKS = [
 
 const QUICK_LINKS = [
   { label: 'Home',          href: '/'                 },
-  { label: 'About Jason',   href: '/#about'            },
+  { label: 'About Jason',   href: '/about'             },
   { label: 'Gallery',       href: '/#gallery'          },
   { label: 'Reviews',       href: '/#reviews'          },
   { label: 'Process',       href: '/#process'          },
-  { label: 'Contact',       href: '/#contact'         },
+  { label: 'Contact',       href: '/contact'          },
 ];
 
 export default function Footer() {

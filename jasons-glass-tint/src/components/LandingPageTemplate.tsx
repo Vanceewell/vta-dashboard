@@ -36,8 +36,17 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
     }).catch(() => {});
   }, [hero.slot]);
 
+  // FAQ structured data built from the same list shown on the page, so the
+  // markup always matches the visible questions (Google requires that).
+  const faqSchema = faqs.length ? {
+    '@context':  'https://schema.org',
+    '@type':     'FAQPage',
+    mainEntity:  faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  } : null;
+
   return (
     <>
+      {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
       <Navigation />
 
       {/* ── HERO ──── */}

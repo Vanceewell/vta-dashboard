@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LandingPageTemplate from '@/components/LandingPageTemplate';
 
 export const metadata: Metadata = {
-  title: "Automotive Window Tinting San Clemente | Jason's Glass Tint",
-  description: "Professional automotive window tinting in San Clemente. Jason personally installs premium American-made film on all vehicle types. Call (949) 496-8468 for a quote.",
+  title: "Car Window Tinting in San Clemente",
+  description: "Car, truck and SUV window tinting in San Clemente. Jason personally installs premium American-made film on every vehicle. Call (949) 496-8468 for a quote.",
   openGraph: {
     title: "Automotive Window Tinting San Clemente | Jason's Glass Tint",
     description: "40+ years tinting cars, trucks, and SUVs in San Clemente. Premium American-made film, factory-precise installation by Jason himself.",

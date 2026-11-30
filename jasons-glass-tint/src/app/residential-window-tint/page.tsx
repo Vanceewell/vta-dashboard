@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LandingPageTemplate from '@/components/LandingPageTemplate';
 
 export const metadata: Metadata = {
-  title: "Residential Window Tinting San Clemente | Jason's Glass Tint",
-  description: "Professional residential window tinting in San Clemente and South Orange County. Reduce heat, block UV, protect interiors, and lower energy costs. Call (949) 496-8468.",
+  title: "Home Window Tinting in San Clemente",
+  description: "Home window tinting in San Clemente and South Orange County. Cut heat and glare, block UV, and protect floors and furniture. Call (949) 496-8468.",
   openGraph: {
     title: "Residential Window Tinting San Clemente | Jason's Glass Tint",
     description: "Premium home window tinting by Jason himself. Solar control, privacy film, and safety film for San Clemente homes and South Orange County.",

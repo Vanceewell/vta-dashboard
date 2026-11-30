@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LandingPageTemplate from '@/components/LandingPageTemplate';
 
 export const metadata: Metadata = {
-  title: "Window Tinting San Juan Capistrano | Jason's Glass Tint",
-  description: "Professional window tinting for homes and businesses in San Juan Capistrano. Serving SJC and South Orange County since 1989. Call (949) 496-8468.",
+  title: "Window Tinting in San Juan Capistrano",
+  description: "Window tinting for homes and businesses in San Juan Capistrano, serving SJC since 1989. Jason personally installs every job. Call (949) 496-8468.",
   openGraph: {
     title: "Window Tinting San Juan Capistrano | Jason's Glass Tint",
     description: "Premium residential and commercial window tinting in San Juan Capistrano by Jason himself. 40+ years experience.",

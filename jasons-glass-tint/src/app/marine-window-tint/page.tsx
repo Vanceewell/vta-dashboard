@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LandingPageTemplate from '@/components/LandingPageTemplate';
 
 export const metadata: Metadata = {
-  title: "Marine Window Tinting San Clemente & Dana Point | Jason's Glass Tint",
-  description: "Professional marine window tinting for boats, yachts, and watercraft in San Clemente and Dana Point. Marine-grade film built for salt air and coastal UV. Call (949) 496-8468.",
+  title: "Boat & Marine Window Tint, Dana Point",
+  description: "Marine window tinting for boats and yachts in Dana Point and San Clemente. Marine-grade film built for salt air and coastal sun. Call (949) 496-8468.",
   openGraph: {
     title: "Marine Window Tinting San Clemente | Jason's Glass Tint",
     description: "Marine-grade window film for boats and yachts at Dana Point Harbor and San Clemente. Jason personally installs every marine project.",

@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LandingPageTemplate from '@/components/LandingPageTemplate';
 
 export const metadata: Metadata = {
-  title: "Safety & Security Window Film | Jason's Glass Tint — San Clemente",
-  description: "Professional safety and security window film installation in San Clemente. Reinforce glass, slow forced entry, protect against accidents. Installed personally by Jason. Call (949) 496-8468.",
+  title: "Safety & Security Window Film, San Clemente",
+  description: "Safety and security window film in San Clemente. Holds broken glass in place and slows forced entry. Installed personally by Jason. Call (949) 496-8468.",
   openGraph: {
     title: "Safety & Security Window Film | Jason's Glass Tint",
     description: "Safety film holds broken glass in place — added protection for homes, businesses, and vehicles. Installed personally by Jason in San Clemente and South Orange County.",

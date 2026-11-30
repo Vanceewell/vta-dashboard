@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LandingPageTemplate from '@/components/LandingPageTemplate';
 
 export const metadata: Metadata = {
-  title: "Window Tinting Dana Point | Jason's Glass Tint",
-  description: "Professional window tinting for automotive, residential, and marine in Dana Point. Serving Dana Point since 1989. Call (949) 496-8468 for a quote.",
+  title: "Window Tinting in Dana Point",
+  description: "Car, home and boat window tinting in Dana Point, serving the area since 1989. Jason personally installs every job. Call (949) 496-8468 for a quote.",
   openGraph: {
     title: "Window Tinting Dana Point | Jason's Glass Tint",
     description: "Car, home, and boat tinting in Dana Point by Jason himself. 40+ years experience, no subcontractors, premium film.",

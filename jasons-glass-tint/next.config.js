@@ -23,6 +23,8 @@ const nextConfig = {
   // ranking to the matching new page.
   async redirects() {
     return [
+      // 11-30: fixed the spelling (the community is Rancho Mission Viejo).
+      { source: '/ranch-mission-viejo-window-tint', destination: '/rancho-mission-viejo-window-tint', permanent: true },
       { source: '/service/residential', destination: '/residential-window-tint', permanent: true },
       { source: '/residential.htm', destination: '/residential-window-tint', permanent: true },
       { source: '/custom-house', destination: '/residential-window-tint', permanent: true },

@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LandingPageTemplate from '@/components/LandingPageTemplate';
 
 export const metadata: Metadata = {
-  title: "Window Tinting Talega, CA | Jason's Glass Tint — San Clemente",
-  description: "Premium residential and automotive window tinting for Talega homeowners. Reduce heat, block UV, protect interiors. Jason personally installs every project. Call (949) 496-8468.",
+  title: "Window Tinting in Talega, San Clemente",
+  description: "Window tinting for Talega homes and cars. Cut afternoon heat, block UV and protect your interiors. Jason installs every job himself. Call (949) 496-8468.",
   openGraph: {
     title: "Window Tinting Talega, CA | Jason's Glass Tint",
     description: "Serving Talega since 1989. Premium home and automotive tinting by Jason himself. No subcontractors, honest pricing.",

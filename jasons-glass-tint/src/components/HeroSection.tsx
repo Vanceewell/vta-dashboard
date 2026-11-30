@@ -237,7 +237,7 @@ function HeroLogoImage({ src }: { src: string }) {
   return (
     <img
       src={src}
-      alt="Jason's Glass Tint"
+      alt="Jason's Glass Tint, window tinting in San Clemente since 1989"
       onError={() => setImgError(true)}
       className="w-full h-auto object-contain drop-shadow-[0_4px_40px_rgba(0,0,0,0.7)]"
       style={{ maxWidth: '100%', display: 'block', margin: '0 auto' }}

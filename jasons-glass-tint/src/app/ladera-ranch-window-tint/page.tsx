@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LandingPageTemplate from '@/components/LandingPageTemplate';
 
 export const metadata: Metadata = {
-  title: "Window Tinting Ladera Ranch | Jason's Glass Tint -- San Clemente",
-  description: "Premium residential and automotive window tinting for Ladera Ranch. Reduce heat, block UV, protect interiors. Jason personally installs every project. Call (949) 496-8468.",
+  title: "Window Tinting in Ladera Ranch",
+  description: "Home and car window tinting in Ladera Ranch. Less heat, less glare and UV protection for your interiors, installed by Jason himself. Call (949) 496-8468.",
   openGraph: {
     title: "Window Tinting Ladera Ranch | Jason's Glass Tint",
     description: "Serving Ladera Ranch with premium window film installation. Residential, automotive, and commercial tinting by Jason himself. No subcontractors.",

@@ -35,8 +35,8 @@ const AREAS = [
     note: 'Residential & Automotive',
   },
   {
-    name: 'Ranch Mission Viejo',
-    slug: '/ranch-mission-viejo-window-tint',
+    name: 'Rancho Mission Viejo',
+    slug: '/rancho-mission-viejo-window-tint',
     desc: "Family-focused living with modern homes built for California sun. Premium residential and automotive tinting.",
     note: 'Family-Focused Living',
   },

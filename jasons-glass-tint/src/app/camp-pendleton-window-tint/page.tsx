@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LandingPageTemplate from '@/components/LandingPageTemplate';
 
 export const metadata: Metadata = {
-  title: "Window Tinting Camp Pendleton | Jason's Glass Tint -- San Clemente",
-  description: "Window tinting serving Marines and military families near Camp Pendleton. Automotive, residential, and base-area housing tinting. Jason personally installs every job. Call (949) 496-8468.",
+  title: "Window Tinting Near Camp Pendleton",
+  description: "Window tinting for Marines and military families near Camp Pendleton. Cars, trucks and homes, installed personally by Jason. Call (949) 496-8468.",
   openGraph: {
     title: "Window Tinting Camp Pendleton | Jason's Glass Tint",
     description: "Serving Marines and military families near Camp Pendleton with premium window film. Automotive and residential tinting by Jason himself -- straight talk, quality work.",

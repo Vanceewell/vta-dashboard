@@ -8,10 +8,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: "Jason's Glass Tint | Window Tinting San Clemente Since 1989",
-    template: "%s | Jason's Glass Tint San Clemente",
+    template: "%s | Jason's Glass Tint",
   },
   description:
-    "San Clemente's most trusted window tint installer since 1989. Jason personally installs every project — automotive, residential, commercial, marine, RV, frost & safety film. No subcontractors. Premium film. Honest pricing.",
+    "Window tinting in San Clemente since 1989. Jason personally installs every job: car, home, office, boat, RV, frost and safety film. Text a photo for a quote.",
   keywords: [
     'window tint San Clemente',
     'window tinting San Clemente',
@@ -50,7 +50,11 @@ export const metadata: Metadata = {
 const localBusinessSchema = {
   '@context':   'https://schema.org',
   '@type':      'LocalBusiness',
+  '@id':        `${SITE_URL}/#business`,
   name:         "Jason's Glass Tint",
+  founder:      { '@type': 'Person', name: 'Jason Ewell', jobTitle: 'Owner and installer' },
+  logo:         `${SITE_URL}/apple-touch-icon.png`,
+  image:        `${SITE_URL}/og-image.jpg`,
   description:  "Premium window tint installation for automotive, residential, commercial, marine, RV, frost, and safety film throughout San Clemente and South Orange County.",
   url:           SITE_URL,
   telephone:    '+19494968468',
@@ -72,6 +76,9 @@ const localBusinessSchema = {
     { '@type': 'City', name: 'Talega' },
     { '@type': 'City', name: 'Dana Point' },
     { '@type': 'City', name: 'San Juan Capistrano' },
+    { '@type': 'Place', name: 'Ladera Ranch' },
+    { '@type': 'Place', name: 'Rancho Mission Viejo' },
+    { '@type': 'Place', name: 'Camp Pendleton' },
     { '@type': 'AdministrativeArea', name: 'South Orange County' },
   ],
   hasOfferCatalog: {
@@ -93,6 +100,15 @@ const localBusinessSchema = {
   priceRange:   '$$',
 };
 
+const websiteSchema = {
+  '@context':  'https://schema.org',
+  '@type':     'WebSite',
+  '@id':       `${SITE_URL}/#website`,
+  url:          SITE_URL,
+  name:        "Jason's Glass Tint",
+  publisher:   { '@id': `${SITE_URL}/#business` },
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
@@ -103,6 +119,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
         {/* Google Analytics: G-NCJLPY9NFT = original May 2026 property (owner account unknown);
             G-CRHJR2ZTST = Vance's own GA account, property "Jason's Glass Tint" (added 2026-11-30) */}

@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LandingPageTemplate from '@/components/LandingPageTemplate';
 
 export const metadata: Metadata = {
-  title: "Window Tinting San Clemente | Jason's Glass Tint — Since 1989",
-  description: "San Clemente's most trusted window tint installer since 1989. Jason personally installs every job — automotive, residential, commercial, and marine tinting. Call (949) 496-8468.",
+  title: "Window Tinting San Clemente, Since 1989",
+  description: "San Clemente window tinting since 1989. Jason personally installs every job: cars, homes, businesses and boats. No subcontractors. Call (949) 496-8468.",
   openGraph: {
     title: "Window Tinting San Clemente | Jason's Glass Tint",
     description: "40+ years of window film installation in San Clemente. Jason personally installs every project. No subcontractors. Premium film. Honest pricing.",
@@ -12,22 +12,9 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://www.jasonsglasstint.com/san-clemente-window-tint' },
 };
 
-const faqSchema = {
-  '@context':   'https://schema.org',
-  '@type':      'FAQPage',
-  mainEntity: [
-    {
-      '@type':          'Question',
-      name:             'Does Jason install tint himself or does he use subcontractors?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Jason personally installs every single job. He has no employees and uses no subcontractors. The person you talk to on the phone is the person who shows up and does the work.' },
-    },
-  ],
-};
-
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <LandingPageTemplate
         hero={{
           label:    "San Clemente, California",
@@ -61,6 +48,10 @@ export default function Page() {
           'Automotive, residential, commercial, and marine',
         ]}
         faqs={[
+          {
+            q: "Does Jason install tint himself or does he use subcontractors?",
+            a: "Jason personally installs every single job. He has no employees and uses no subcontractors. The person you talk to on the phone is the person who shows up and does the work.",
+          },
           {
             q: "What type of window film does Jason use?",
             a: "Jason installs only professional-grade film from Madico Window Film. He does not stock or install bargain-bin film. The right film for your project depends on your goals — heat rejection, UV protection, privacy, or aesthetics — and Jason will walk you through the options.",

@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LandingPageTemplate from '@/components/LandingPageTemplate';
 
 export const metadata: Metadata = {
-  title: "Frost Film & Privacy Window Film | Jason's Glass Tint — San Clemente",
-  description: "Professional frosted and privacy window film installation in San Clemente. Elegant, light-preserving privacy for homes and offices. Installed personally by Jason. Call (949) 496-8468.",
+  title: "Frosted Privacy Window Film, San Clemente",
+  description: "Frosted privacy film in San Clemente for bathrooms, office glass and front doors. Keeps the light, blocks the view. Installed by Jason. Call (949) 496-8468.",
   openGraph: {
     title: "Frost Film & Privacy Window Film | Jason's Glass Tint",
     description: "Frosted privacy film for bathrooms, office glass, and residential windows. Natural light in, unwanted sightlines out. 40+ years of professional installation.",
