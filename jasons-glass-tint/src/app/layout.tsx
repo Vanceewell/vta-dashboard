@@ -100,6 +100,12 @@ const localBusinessSchema = {
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Safety Film Installation' } },
     ],
   },
+  // Hours copied from his Google Business Profile on 2026-11-30. Keep the two in sync.
+  openingHoursSpecification: [
+    { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '08:00', closes: '19:00' },
+    { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Friday',   opens: '08:00', closes: '18:00' },
+    { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '08:00', closes: '17:00' },
+  ],
   foundingDate: '1989',
   sameAs:       ['https://www.google.com/maps?cid=10756109855489898423', 'https://www.yelp.com/biz/jasons-glass-tint-san-clemente', 'https://www.facebook.com/talegatint/'],
   hasMap:       'https://www.google.com/maps?cid=10756109855489898423',

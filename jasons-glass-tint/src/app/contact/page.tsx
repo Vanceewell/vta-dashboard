@@ -42,6 +42,14 @@ export default function ContactPage() {
         <li>Call: <a href="tel:9494968468">(949) 496-8468</a></li>
       </ul>
 
+      <h2>Hours</h2>
+      <ul>
+        <li>Monday to Thursday: 8 AM to 7 PM</li>
+        <li>Friday: 8 AM to 6 PM</li>
+        <li>Saturday: 8 AM to 5 PM</li>
+        <li>Sunday: closed</li>
+      </ul>
+
       <h2>Location</h2>
       <p>
         Jason&apos;s Glass Tint<br />
