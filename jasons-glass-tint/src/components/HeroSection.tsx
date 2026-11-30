@@ -7,7 +7,7 @@ import { loadHeroConfig, DEFAULT_CONFIG, type HeroConfig } from '@/lib/heroConfi
 import { fetchSiteImages, type SiteImageMap } from '@/lib/siteImages';
 import { SITE_IMAGE_URLS } from '@/lib/siteImageSnapshot';
 
-const LOGO_SRC_DEFAULT = '/images/ChatGPT%20Image%20May%207%2C%202026%2C%2009_16_16%20PM.png';
+const LOGO_SRC_DEFAULT = '/images/jasons-glass-tint-logo.webp'; // 145 KB WebP of the original 2 MB PNG (kept in public/images)
 const HERO_BG_DEFAULT   = SITE_IMAGE_URLS.heroBackground ?? '/images/site/heroBackground.jpg';
 export const HERO_IMAGE_STORAGE_KEY = 'jgt_image_overrides_v1';
 
@@ -238,6 +238,9 @@ function HeroLogoImage({ src }: { src: string }) {
     <img
       src={src}
       alt="Jason's Glass Tint, window tinting in San Clemente since 1989"
+      width={1536}
+      height={1024}
+      fetchPriority="high"
       onError={() => setImgError(true)}
       className="w-full h-auto object-contain drop-shadow-[0_4px_40px_rgba(0,0,0,0.7)]"
       style={{ maxWidth: '100%', display: 'block', margin: '0 auto' }}

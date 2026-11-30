@@ -28,8 +28,8 @@ const config: Config = {
       },
       fontFamily: {
         // AI-EDITABLE: typography
-        display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        sans:    ['"Outfit"', 'system-ui', 'sans-serif'],
+        display: ['var(--font-cormorant)', 'Georgia', 'serif'],
+        sans:    ['var(--font-outfit)', 'system-ui', 'sans-serif'],
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',

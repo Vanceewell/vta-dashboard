@@ -1,5 +1,11 @@
 import type { Metadata } from 'next';
+import { Outfit, Cormorant_Garamond } from 'next/font/google';
 import './globals.css';
+
+// Fonts are downloaded at build time and served from this site, so the page
+// no longer waits on a render-blocking request to Google Fonts.
+const outfit = Outfit({ subsets: ['latin'], weight: ['200', '300', '400', '500', '600'], variable: '--font-outfit', display: 'swap' });
+const cormorant = Cormorant_Garamond({ subsets: ['latin'], weight: ['300', '400', '500', '600'], style: ['normal', 'italic'], variable: '--font-cormorant', display: 'swap' });
 
 // AI-EDITABLE: site metadata
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.jasonsglasstint.com';
@@ -111,7 +117,7 @@ const websiteSchema = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${outfit.variable} ${cormorant.variable}`}>
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

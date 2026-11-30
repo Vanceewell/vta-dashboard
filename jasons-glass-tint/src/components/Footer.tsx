@@ -73,7 +73,7 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="font-sans text-jgt-text text-xs tracking-[0.18em] uppercase font-500 mb-5">Services</h4>
+            <h3 className="font-sans text-jgt-text text-xs tracking-[0.18em] uppercase font-500 mb-5">Services</h3>
             <ul className="space-y-2.5">
               {SERVICE_LINKS.map((l) => (
                 <li key={l.label}>
@@ -87,7 +87,7 @@ export default function Footer() {
 
           {/* Service Areas */}
           <div>
-            <h4 className="font-sans text-jgt-text text-xs tracking-[0.18em] uppercase font-500 mb-5">Service Areas</h4>
+            <h3 className="font-sans text-jgt-text text-xs tracking-[0.18em] uppercase font-500 mb-5">Service Areas</h3>
             <ul className="space-y-2.5">
               {AREA_LINKS.map((l) => (
                 <li key={l.label}>
@@ -101,7 +101,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-sans text-jgt-text text-xs tracking-[0.18em] uppercase font-500 mb-5">Quick Links</h4>
+            <h3 className="font-sans text-jgt-text text-xs tracking-[0.18em] uppercase font-500 mb-5">Quick Links</h3>
             <ul className="space-y-2.5">
               {QUICK_LINKS.map((l) => (
                 <li key={l.label}>
@@ -132,7 +132,7 @@ export default function Footer() {
             {' · '}<Link href="/privacy" className="hover:text-jgt-gold">Privacy</Link>
             {' · '}<Link href="/accessibility" className="hover:text-jgt-gold">Accessibility</Link>
           </p>
-          <p className="font-sans text-jgt-gold/60 text-xs tracking-wide italic">
+          <p className="font-sans text-jgt-gold/80 text-xs tracking-wide italic">
             One town, one tint.
           </p>
         </div>

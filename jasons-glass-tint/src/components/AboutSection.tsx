@@ -150,7 +150,7 @@ export default function AboutSection() {
               className="glass-light p-6"
             >
               <div className="text-jgt-gold mb-4">{c.icon}</div>
-              <h4 className="font-sans text-jgt-text text-sm font-500 tracking-wide mb-2">{c.title}</h4>
+              <h3 className="font-sans text-jgt-text text-sm font-500 tracking-wide mb-2">{c.title}</h3>
               <p className="font-sans text-jgt-muted text-xs leading-relaxed">{c.desc}</p>
             </motion.div>
           ))}

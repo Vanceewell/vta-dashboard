@@ -1,6 +1,7 @@
 'use client';
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { motion } from 'framer-motion';
 import Navigation from './Navigation';
 import Footer from './Footer';
@@ -37,6 +38,17 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
     }).catch(() => {});
   }, [hero.slot]);
 
+  // Breadcrumb data (Home > this page) for search engines.
+  const pathname = usePathname();
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type':    'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.jasonsglasstint.com/' },
+      { '@type': 'ListItem', position: 2, name: hero.headline, item: `https://www.jasonsglasstint.com${pathname}` },
+    ],
+  };
+
   // Two real customer reviews per page; the pair varies by page so the pages
   // don't all repeat the same two.
   const start = hero.headline.length % REVIEWS.length;
@@ -65,7 +77,9 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
   return (
     <>
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Navigation />
+      <main>
 
       {/* ── HERO ──── */}
       <section className="relative min-h-[70vh] flex items-end pb-20 lg:pb-28 overflow-hidden bg-jgt-black">
@@ -252,6 +266,7 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
         </div>
       </section>
 
+      </main>
       <Footer />
       <FloatingCTA />
     </>

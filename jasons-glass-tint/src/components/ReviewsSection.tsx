@@ -131,14 +131,17 @@ export default function ReviewsSection() {
             </button>
 
             {/* Dots */}
-            <div className="flex gap-2">
+            <div className="flex">
               {REVIEWS.map((_, i) => (
+                // 24px-tall tap area around each small dot (easier to hit on a phone)
                 <button
                   key={i}
                   onClick={() => setIdx(i)}
-                  className={`transition-all duration-300 cursor-pointer ${i === idx ? 'w-6 h-1.5 bg-jgt-gold' : 'w-1.5 h-1.5 bg-jgt-border hover:bg-jgt-muted'}`}
+                  className="group h-6 px-1 flex items-center cursor-pointer"
                   aria-label={`Go to review ${i + 1}`}
-                />
+                >
+                  <span className={`block transition-all duration-300 ${i === idx ? 'w-6 h-1.5 bg-jgt-gold' : 'w-1.5 h-1.5 bg-jgt-border group-hover:bg-jgt-muted'}`} />
+                </button>
               ))}
             </div>
 
