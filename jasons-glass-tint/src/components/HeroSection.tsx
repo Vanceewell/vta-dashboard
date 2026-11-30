@@ -89,11 +89,7 @@ export default function HeroSection({
             marginBottom: mb(L.gapSanClementeLogo),
             transform: `translateY(${L.yOffsetSanClemente}px)`,
           }}>
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.2 }}
-            >
+            <div className="hero-enter" style={{ animationDuration: '0.8s', animationDelay: '0.2s', ['--hero-y' as string]: '20px' }}>
               <div className="flex items-center justify-center gap-4">
                 <div className="w-8 h-[1px] bg-jgt-gold/60" />
                 <span
@@ -104,7 +100,7 @@ export default function HeroSection({
                 </span>
                 <div className="w-8 h-[1px] bg-jgt-gold/60" />
               </div>
-            </motion.div>
+            </div>
           </div>
 
           {/* ── 2. Logo ── */}
@@ -115,14 +111,12 @@ export default function HeroSection({
             transform: `translateY(${L.yOffsetLogo}px)`,
           }}>
             {/* The logo is the page headline: its alt text ("Jason's Glass Tint") is the H1. */}
-            <motion.h1
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.9, delay: 0.35, ease: [0.25, 0.1, 0, 1] }}
-              className="relative w-full mx-auto"
+            <h1
+              className="hero-enter relative w-full mx-auto"
+              style={{ animationDuration: '0.9s', animationDelay: '0.35s', ['--hero-y' as string]: '30px', animationTimingFunction: 'cubic-bezier(0.25, 0.1, 0, 1)' }}
             >
               <HeroLogoImage src={heroLogo} />
-            </motion.h1>
+            </h1>
           </div>
 
           {/* ── 3. Since 1989 ── */}
@@ -130,15 +124,12 @@ export default function HeroSection({
             marginBottom: mb(L.gapSinceParagraph),
             transform: `translateY(${L.yOffsetSince}px)`,
           }}>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.55 }}
-              className="font-display italic font-light text-jgt-gold/90"
-              style={{ fontSize: 'clamp(1.8rem, 4vw, 3rem)' }}
+            <p
+              className="hero-enter font-display italic font-light text-jgt-gold/90"
+              style={{ fontSize: 'clamp(1.8rem, 4vw, 3rem)', animationDuration: '0.8s', animationDelay: '0.55s', ['--hero-y' as string]: '20px' }}
             >
               Since 1989
-            </motion.p>
+            </p>
           </div>
 
           {/* ── 4. Paragraph ── */}
@@ -146,16 +137,13 @@ export default function HeroSection({
             marginBottom: mb(L.gapParagraphButtons),
             transform: `translateY(${L.yOffsetParagraph}px)`,
           }}>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.7 }}
-              className="font-sans font-light text-jgt-muted max-w-2xl mx-auto leading-relaxed"
-              style={{ fontSize: 'clamp(0.85rem, 1.4vw, 1rem)' }}
+            <p
+              className="hero-enter font-sans font-light text-jgt-muted max-w-2xl mx-auto leading-relaxed"
+              style={{ fontSize: 'clamp(0.85rem, 1.4vw, 1rem)', animationDuration: '0.8s', animationDelay: '0.7s', ['--hero-y' as string]: '20px' }}
             >
               Premium window tint installation for automotive, residential, commercial, RV,
               marine, frost, and safety film projects throughout San Clemente and South Orange County.
-            </motion.p>
+            </p>
           </div>
 
           {/* ── 5. CTA Buttons ── */}
@@ -163,11 +151,9 @@ export default function HeroSection({
             marginBottom: mb(L.gapButtonsStats),
             transform: `translateY(${L.yOffsetButtons}px)`,
           }}>
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.85 }}
-              className="flex flex-col sm:flex-row items-center justify-center gap-4"
+            <div
+              className="hero-enter flex flex-col sm:flex-row items-center justify-center gap-4"
+              style={{ animationDuration: '0.8s', animationDelay: '0.85s', ['--hero-y' as string]: '20px' }}
             >
               <a href="sms:9494968468" onClick={() => trackTextJasonClick('hero')} className="btn-gold text-xs px-8 py-4 w-full sm:w-auto justify-center">
                 <PhoneIcon />
@@ -176,17 +162,15 @@ export default function HeroSection({
               <a href="#gallery" className="btn-outline text-xs px-8 py-4 w-full sm:w-auto justify-center">
                 View Projects
               </a>
-            </motion.div>
+            </div>
           </div>
 
           {/* ── 6. Stats Row ── */}
           {/* No y in initial/animate — same pattern that already worked, now consistent */}
           <div style={{ transform: `translateY(${L.yOffsetStats}px)`, width: '100%' }}>
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 1, delay: 1.1 }}
-              className="flex flex-wrap items-center justify-center gap-8 pt-5 border-t border-white/10 w-full"
+            <div
+              className="hero-enter flex flex-wrap items-center justify-center gap-8 pt-5 border-t border-white/10 w-full"
+              style={{ animationDuration: '1s', animationDelay: '1.1s', ['--hero-y' as string]: '0px' }}
             >
               {[
                 { value: '40+',     label: 'Years Experience' },
@@ -199,7 +183,7 @@ export default function HeroSection({
                   <div className="font-sans text-[10px] tracking-[0.18em] uppercase text-jgt-muted">{stat.label}</div>
                 </div>
               ))}
-            </motion.div>
+            </div>
           </div>
 
         </div>

@@ -88,7 +88,7 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
         <img src={heroImgUrl} alt={`${hero.headline}, Jason's Glass Tint`} fetchPriority="high" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black/40" />
         <div className="relative max-w-5xl mx-auto px-6 lg:px-8">
-          <motion.div initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
+          <div className="hero-enter" style={{ animationDuration: '0.8s', ['--hero-y' as string]: '28px' }}>
             <span className="section-label">{hero.label}</span>
             <h1 className="font-display text-jgt-text mt-4 mb-4" style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}>
               {hero.headline}
@@ -100,7 +100,7 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
               <a href="sms:9494968468" onClick={() => trackTextJasonClick('landing_hero')} className="btn-gold text-xs px-8 py-4">Text Jason Now</a>
               <a href="tel:9494968468" onClick={() => trackPhoneCallClick('landing_hero')} className="btn-outline text-xs px-8 py-4">Call (949) 496-8468</a>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 

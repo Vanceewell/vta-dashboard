@@ -377,3 +377,16 @@ input[type="range"]::-webkit-slider-thumb {
   border-color: var(--gold) !important;
   background: rgba(197, 160, 86, 0.06) !important;
 }
+
+/* Hero entrance: fade + slide up. Pure CSS so the top of the page shows as soon
+   as it is painted, instead of staying invisible until JavaScript loads. */
+@keyframes heroEnter {
+  from { opacity: 0; transform: translateY(var(--hero-y, 20px)); }
+  to   { opacity: 1; transform: none; }
+}
+.hero-enter {
+  animation: heroEnter 0.8s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-enter { animation: none; }
+}
