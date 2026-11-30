@@ -40,10 +40,9 @@ const nextConfig = {
   // ranking to the matching new page.
   async redirects() {
     return [
-      // Short link Jason can text customers: jasonsglasstint.com/review opens his
-      // Google listing's review box. Temporary redirect so the target can be
-      // swapped for the official g.page review link from his Google profile.
-      { source: '/review', destination: 'https://www.google.com/search?q=Jason%27s+Glass+Tint+San+Clemente&ludocid=10756109855489898423#lrd=0x0:0x954560ecdd8db7b7,3', permanent: false },
+      // Short link Jason can text customers: jasonsglasstint.com/review goes to his
+      // official Google review link (the g.page link from his own Business Profile).
+      { source: '/review', destination: 'https://g.page/r/Cbe3jd3sYEWVEAE/review', permanent: false },
       // 11-30: fixed the spelling (the community is Rancho Mission Viejo).
       { source: '/ranch-mission-viejo-window-tint', destination: '/rancho-mission-viejo-window-tint', permanent: true },
       { source: '/service/residential', destination: '/residential-window-tint', permanent: true },
