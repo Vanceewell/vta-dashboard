@@ -9,8 +9,8 @@ const SERVICE_LINKS = [
   { label: 'Commercial Tint',    href: '/commercial-window-tint'           },
   { label: 'Marine Tint',        href: '/marine-window-tint'               },
   { label: 'RV Tint',            href: '/#contact'                          },
-  { label: 'Frost Film',         href: '/#contact'                          },
-  { label: 'Safety Film',        href: '/#contact'                          },
+  { label: 'Frost Film',         href: '/frost-film'                          },
+  { label: 'Safety Film',        href: '/safety-film'                          },
 ];
 
 const AREA_LINKS = [
