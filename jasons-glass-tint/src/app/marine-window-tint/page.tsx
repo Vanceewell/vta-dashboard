@@ -61,7 +61,7 @@ export default function Page() {
         },
         {
           q: 'How long does marine window film last?',
-          a: "Marine-grade film from professional manufacturers typically carries a 5–10 year warranty depending on the product. In practice, well-installed marine film on vessels properly maintained in a covered slip often lasts longer than the warranty period.",
+          a: "Marine-grade film from professional manufacturers comes with a manufacturer warranty, and the length depends on the product. In practice, well-installed marine film on vessels properly maintained in a covered slip often lasts longer than the warranty period.",
         },
       ]}
       relatedLinks={[
