@@ -10,7 +10,7 @@ import { SITE_IMAGE_URLS } from '@/lib/siteImageSnapshot';
 import { trackTextJasonClick, trackPhoneCallClick } from '@/lib/gtag';
 import { REVIEWS } from './ReviewsSection';
 
-export interface FAQ     { q: string; a: string; }
+export interface FAQ     { q: string; a: string; cta?: boolean; }
 export interface LPProps {
   hero: {
     label:    string;
@@ -42,12 +42,24 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
   const start = hero.headline.length % REVIEWS.length;
   const pageReviews = [REVIEWS[start], REVIEWS[(start + 3) % REVIEWS.length]];
 
+  // Every page leads with the price question (the most-searched one). No dollar
+  // figures: Jason quotes each job, so the answer sends people to a quote.
+  const hasCostFaq = faqs.some(f => /cost|how much|price/i.test(f.q));
+  const allFaqs: FAQ[] = hasCostFaq ? faqs : [
+    {
+      q: 'How much does window tint cost?',
+      a: "It depends on what you're tinting (the vehicle, or the number and size of windows) and the film you choose, so Jason quotes every job individually. The price he quotes is the price you pay, with no upsells or hidden fees. Text him a photo of your car or windows at (949) 496-8468 and he'll reply personally with a recommendation and a price.",
+      cta: true,
+    },
+    ...faqs,
+  ];
+
   // FAQ structured data built from the same list shown on the page, so the
   // markup always matches the visible questions (Google requires that).
-  const faqSchema = faqs.length ? {
+  const faqSchema = allFaqs.length ? {
     '@context':  'https://schema.org',
     '@type':     'FAQPage',
-    mainEntity:  faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    mainEntity:  allFaqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   } : null;
 
   return (
@@ -195,7 +207,7 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
           </motion.div>
 
           <div className="space-y-4">
-            {faqs.map((faq, i) => (
+            {allFaqs.map((faq, i) => (
               <motion.details
                 key={i}
                 initial={{ opacity: 0, y: 16 }}
@@ -211,6 +223,12 @@ export default function LandingPageTemplate({ hero, intro, sections, benefits, b
                 <div className="px-6 pb-5">
                   <div className="w-full h-[1px] bg-jgt-border/40 mb-4" />
                   <p className="font-sans font-light text-jgt-muted text-sm leading-relaxed">{faq.a}</p>
+                  {faq.cta && (
+                    <div className="flex flex-wrap gap-3 mt-5">
+                      <a href="sms:9494968468" onClick={() => trackTextJasonClick('faq_cost')} className="btn-gold text-xs px-6 py-3">Get a Quote Now</a>
+                      <a href="tel:9494968468" onClick={() => trackPhoneCallClick('faq_cost')} className="btn-outline text-xs px-6 py-3">Call (949) 496-8468</a>
+                    </div>
+                  )}
                 </div>
               </motion.details>
             ))}
